@@ -1,5 +1,7 @@
 # Marcus Baw
 
+[![clinicians that code: verified builder](https://cliniciansthatcode.com/badge/verified.svg)](https://cliniciansthatcode.com/directory/#p-marcus-baw)
+
 GP, clinical informatician and software developer, based in Yorkshire, UK. An "NHS General Hacktitioner".
 
 I believe open source is an ethical imperative in medicine. Healthcare software affects people's lives directly, so it should be transparent, auditable and built in the open.
